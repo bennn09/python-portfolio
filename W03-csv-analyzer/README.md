@@ -1,4 +1,7 @@
 # 第三周學習紀錄
+## 執行畫面 / 圖表 / 網頁連結
+<img width="1730" height="650" alt="image" src="https://github.com/user-attachments/assets/ad798f3e-5a1f-48a1-8962-c38e7eac74d3" />
+
 ## 今天 Python 從哪裡取得資料？
 由students.csv
 
