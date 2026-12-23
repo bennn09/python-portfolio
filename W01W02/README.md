@@ -2,6 +2,9 @@
 
 ## 解決目標
 從一筆成績中，得到最高和最低分、平均分數、排名(由高到低)、及格人數
+## 執行畫面 / 圖表 / 網頁連結
+<img width="622" height="207" alt="image" src="https://github.com/user-attachments/assets/3ae98c43-25c5-495b-a948-682cd2ad54bb" />
+
 ## 使用的Python技術
 - List 串列:儲存一筆成績
 - 迴圈:跑過陣列中的所有成績
