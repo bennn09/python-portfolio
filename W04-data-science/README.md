@@ -3,6 +3,13 @@
 ## 專案名稱與簡介
 -目的:資料處理、轉換、分析得到想要的數據
 -主題:學生數據分析
+## 執行畫面 / 圖表 / 網頁連結
+-Class Data Explorer 程式碼
+<img width="244" height="54" alt="image" src="https://github.com/user-attachments/assets/57646e8d-2e68-4835-8551-f3c506928725" />  
+
+-高分與不及格篩選
+<img width="276" height="214" alt="image" src="https://github.com/user-attachments/assets/e57fa25a-7b92-4d5e-ab13-2b1006288071" />
+
 
 ## 如何執行這支程式
 ### 1. 讀取 CSV 檔案:
