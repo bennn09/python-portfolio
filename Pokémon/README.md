@@ -3,7 +3,13 @@
 ## 1. 作品簡介與執行結果
 - **本週目標**：（用 1～2 句話說明這支程式在做什麼）
 - **執行畫面 / 圖表 / 網頁連結**：
-（請在此直接按 Ctrl+V 貼上終端機執行截圖、圖表，或貼上 Streamlit 網址）
+- card_demo.py程式網頁化:
+<img width="1021" height="693" alt="image" src="https://github.com/user-attachments/assets/04832f25-1097-4d3e-8c95-d223a028ecc7" />
+-main.py:
+<img width="1769" height="775" alt="image" src="https://github.com/user-attachments/assets/1bf0e617-841d-47ae-8b95-5620d4270bc6" />
+<img width="1800" height="764" alt="image" src="https://github.com/user-attachments/assets/e61e1c1e-43de-4da6-bb14-61cda5fa7b31" />
+
+
 
 ## 2. 本週核心觀察與 Challenge
 - **我的數據觀察 / 測試結果**：
